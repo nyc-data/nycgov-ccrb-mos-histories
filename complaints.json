@@ -2112094,9 +2112094,7 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Formalized Training)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Formalized Training)"
   },
   {
     "officer_id": "929087",
@@ -2112104,9 +2112102,7 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide shield number",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "929087",
@@ -2112114,9 +2112110,7 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide shield number",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "959069",
@@ -2112196,9 +2112190,7 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Formalized Training)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Formalized Training)"
   },
   {
     "officer_id": "959705",
@@ -2112206,9 +2112198,7 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide shield number",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "959705",
@@ -2112216,9 +2112206,7 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide shield number",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "961953",
@@ -2112828,9 +2112816,7 @@
     "complaint_date": "2025-05-29",
     "fado_type": "Abuse of Authority",
     "allegation": "Sex Miscon (Humiliation: fail to cover)",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "967702",
@@ -2112862,9 +2112848,7 @@
     "complaint_date": "2025-05-29",
     "fado_type": "Abuse of Authority",
     "allegation": "Sex Miscon (Humiliation: fail to cover)",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "968158",
@@ -2112896,9 +2112880,7 @@
     "complaint_date": "2025-05-29",
     "fado_type": "Force",
     "allegation": "Physical force",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "968158",
@@ -2112954,9 +2112936,7 @@
     "complaint_date": "2025-05-29",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Command Discipline B)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Command Discipline B)"
   },
   {
     "officer_id": "970006",
@@ -2112980,9 +2112960,7 @@
     "complaint_date": "2025-05-29",
     "fado_type": "Abuse of Authority",
     "allegation": "Sex Miscon (Humiliation: fail to cover)",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "976438",
@@ -2113898,9 +2113876,7 @@
     "complaint_date": "2025-05-28",
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to provide RTKA card",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "975194",
@@ -2132011,6 +2131987,78 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "937079",
+    "complaint_id": "202507617",
+    "complaint_date": "2025-08-03",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "937079",
+    "complaint_id": "202507617",
+    "complaint_date": "2025-08-03",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide shield number",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "937079",
+    "complaint_id": "202507617",
+    "complaint_date": "2025-08-03",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide shield number",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "937079",
+    "complaint_id": "202507617",
+    "complaint_date": "2025-08-03",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "937079",
+    "complaint_id": "202507617",
+    "complaint_date": "2025-08-03",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "937079",
+    "complaint_id": "202507617",
+    "complaint_date": "2025-08-03",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "937079",
+    "complaint_id": "202507617",
+    "complaint_date": "2025-08-03",
+    "fado_type": "Force",
+    "allegation": "Pepper spray",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "937079",
+    "complaint_id": "202507617",
+    "complaint_date": "2025-08-03",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "937079",
+    "complaint_id": "202507617",
+    "complaint_date": "2025-08-03",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Miscellaneous - Subject Retired"
   },
   {
     "officer_id": "973533",
@@ -2175854,6 +2175902,30 @@
     "board_disposition": "Complainant Uncooperative"
   },
   {
+    "officer_id": "973227",
+    "complaint_id": "202606583",
+    "complaint_date": "2026-07-04",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "973227",
+    "complaint_id": "202606583",
+    "complaint_date": "2026-07-04",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "973227",
+    "complaint_id": "202606583",
+    "complaint_date": "2026-07-04",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
     "officer_id": "965485",
     "complaint_id": "202606584",
     "complaint_date": "2026-07-05",
@@ -2176812,6 +2176884,14 @@
     "board_disposition": "Complainant Uncooperative"
   },
   {
+    "officer_id": "975307",
+    "complaint_id": "202606946",
+    "complaint_date": "2026-06-17",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
     "officer_id": "978183",
     "complaint_id": "202606952",
     "complaint_date": "2026-06-12",
@@ -2177007,6 +2177087,14 @@
     "officer_id": "977207",
     "complaint_id": "202606972",
     "complaint_date": "2026-07-11",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "982884",
+    "complaint_id": "202606984",
+    "complaint_date": "2026-06-21",
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Complainant Uncooperative"
@@ -2178364,6 +2178452,22 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "954994",
+    "complaint_id": "202607443",
+    "complaint_date": "2026-07-21",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "954994",
+    "complaint_id": "202607443",
+    "complaint_date": "2026-07-21",
+    "fado_type": "Force",
+    "allegation": "Hit against inanimate object",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
     "officer_id": "967114",
     "complaint_id": "202607446",
     "complaint_date": "2026-07-01",
@@ -2178849,6 +2178953,14 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of arrest",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "979144",
+    "complaint_id": "202607655",
+    "complaint_date": "2026-07-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Closed - Pending Litigation"
   },
   {
     "officer_id": "953853",
@@ -2181225,6 +2181337,22 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "975965",
+    "complaint_id": "202608886",
+    "complaint_date": "2026-08-04",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "975965",
+    "complaint_id": "202608886",
+    "complaint_date": "2026-08-04",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
     "officer_id": "957918",
     "complaint_id": "202608889",
     "complaint_date": "2026-08-03",
@@ -2181373,6 +2181501,22 @@
     "fado_type": "Discourtesy",
     "allegation": "Word",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "977827",
+    "complaint_id": "202608963",
+    "complaint_date": "2026-08-05",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "978217",
+    "complaint_id": "202608963",
+    "complaint_date": "2026-08-05",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
   },
   {
     "officer_id": "976895",
@@ -2182716,6 +2182860,38 @@
     "board_disposition": "Closed - Pending Litigation"
   },
   {
+    "officer_id": "964486",
+    "complaint_id": "202609390",
+    "complaint_date": "2026-08-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Alleged Victim Unavailable"
+  },
+  {
+    "officer_id": "964486",
+    "complaint_id": "202609390",
+    "complaint_date": "2026-08-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Alleged Victim Unavailable"
+  },
+  {
+    "officer_id": "975943",
+    "complaint_id": "202609390",
+    "complaint_date": "2026-08-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Alleged Victim Unavailable"
+  },
+  {
+    "officer_id": "976788",
+    "complaint_id": "202609390",
+    "complaint_date": "2026-08-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Alleged Victim Unavailable"
+  },
+  {
     "officer_id": "959879",
     "complaint_id": "202609403",
     "complaint_date": "2026-08-23",
@@ -2183172,6 +2183348,14 @@
     "board_disposition": "Complainant Uncooperative"
   },
   {
+    "officer_id": "977593",
+    "complaint_id": "202609500",
+    "complaint_date": "2026-08-22",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
     "officer_id": "951741",
     "complaint_id": "202609506",
     "complaint_date": "2026-08-23",
@@ -2183300,6 +2183484,14 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "981019",
+    "complaint_id": "202609547",
+    "complaint_date": "2026-09-10",
+    "fado_type": "Force",
+    "allegation": "Other",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
     "officer_id": "966144",
     "complaint_id": "202609553",
     "complaint_date": "2026-09-10",
@@ -2183346,6 +2183538,14 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of arrest",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "967400",
+    "complaint_id": "202609576",
+    "complaint_date": "2026-08-11",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Closed - Pending Litigation"
   },
   {
     "officer_id": "980815",
@@ -2183435,6 +2183635,14 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "948690",
+    "complaint_id": "202609649",
+    "complaint_date": "2026-08-27",
+    "fado_type": "Force",
+    "allegation": "Police shield",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
     "officer_id": "959678",
     "complaint_id": "202609674",
     "complaint_date": "2026-09-13",
@@ -2183449,6 +2183657,22 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Seizure of property",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "956307",
+    "complaint_id": "202609685",
+    "complaint_date": "2026-09-13",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "964474",
+    "complaint_id": "202609685",
+    "complaint_date": "2026-09-13",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
   },
   {
     "officer_id": "976354",
@@ -2183547,6 +2183771,14 @@
     "board_disposition": "Complainant Unavailable"
   },
   {
+    "officer_id": "984876",
+    "complaint_id": "202609711",
+    "complaint_date": "2026-09-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
     "officer_id": "953129",
     "complaint_id": "202609712",
     "complaint_date": "2026-08-29",
@@ -2183611,11 +2183843,51 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "983949",
+    "complaint_id": "202609733",
+    "complaint_date": "2026-08-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "983949",
+    "complaint_id": "202609733",
+    "complaint_date": "2026-08-30",
+    "fado_type": "Force",
+    "allegation": "Other",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
     "officer_id": "951830",
     "complaint_id": "202609742",
     "complaint_date": "2026-08-30",
     "fado_type": "Force",
     "allegation": "Chokehold",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "955585",
+    "complaint_id": "202609745",
+    "complaint_date": "2026-09-16",
+    "fado_type": "Discourtesy",
+    "allegation": "Action",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "955585",
+    "complaint_id": "202609745",
+    "complaint_date": "2026-09-16",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "955585",
+    "complaint_id": "202609745",
+    "complaint_date": "2026-09-16",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
     "board_disposition": "Complainant Uncooperative"
   },
   {
@@ -2183859,6 +2184131,54 @@
     "board_disposition": "Complaint Withdrawn"
   },
   {
+    "officer_id": "958242",
+    "complaint_id": "202609828",
+    "complaint_date": "2026-06-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "958242",
+    "complaint_id": "202609828",
+    "complaint_date": "2026-06-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Seizure of property",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "958242",
+    "complaint_id": "202609829",
+    "complaint_date": "2026-07-08",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Entry of Premises",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "958242",
+    "complaint_id": "202609829",
+    "complaint_date": "2026-07-08",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "972198",
+    "complaint_id": "202609839",
+    "complaint_date": "2026-07-09",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "972198",
+    "complaint_id": "202609839",
+    "complaint_date": "2026-07-09",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
     "officer_id": "980613",
     "complaint_id": "202609842",
     "complaint_date": "2026-09-17",
@@ -2183937,6 +2184257,22 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "958809",
+    "complaint_id": "202609862",
+    "complaint_date": "2026-09-03",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "977868",
+    "complaint_id": "202609862",
+    "complaint_date": "2026-09-03",
+    "fado_type": "Force",
+    "allegation": "Hit against inanimate object",
+    "board_disposition": "Closed - Pending Litigation"
   },
   {
     "officer_id": "976756",
@@ -2184123,6 +2184459,14 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "982375",
+    "complaint_id": "202609911",
+    "complaint_date": "2026-08-22",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
     "officer_id": "976866",
     "complaint_id": "202609915",
     "complaint_date": "2026-09-18",
@@ -2184251,6 +2184595,30 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "982384",
+    "complaint_id": "202609988",
+    "complaint_date": "2026-09-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "982384",
+    "complaint_id": "202609988",
+    "complaint_date": "2026-09-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Retaliatory summons",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "982384",
+    "complaint_id": "202609988",
+    "complaint_date": "2026-09-18",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
     "officer_id": "964175",
     "complaint_id": "202609991",
     "complaint_date": "2026-09-18",
@@ -2184265,6 +2184633,70 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "977370",
+    "complaint_id": "202609995",
+    "complaint_date": "2026-09-10",
+    "fado_type": "Discourtesy",
+    "allegation": "Action",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "977370",
+    "complaint_id": "202609995",
+    "complaint_date": "2026-09-10",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "977370",
+    "complaint_id": "202609995",
+    "complaint_date": "2026-09-10",
+    "fado_type": "Force",
+    "allegation": "Handcuffs too tight",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "977370",
+    "complaint_id": "202609995",
+    "complaint_date": "2026-09-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "977370",
+    "complaint_id": "202609995",
+    "complaint_date": "2026-09-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "977370",
+    "complaint_id": "202609995",
+    "complaint_date": "2026-09-10",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "983021",
+    "complaint_id": "202609995",
+    "complaint_date": "2026-09-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "984359",
+    "complaint_id": "202609995",
+    "complaint_date": "2026-09-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
   },
   {
     "officer_id": "981267",
@@ -2184291,6 +2184723,46 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "943934",
+    "complaint_id": "202610013",
+    "complaint_date": "2026-09-19",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "943934",
+    "complaint_id": "202610013",
+    "complaint_date": "2026-09-19",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Seizure of property",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "943934",
+    "complaint_id": "202610013",
+    "complaint_date": "2026-09-19",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "943934",
+    "complaint_id": "202610013",
+    "complaint_date": "2026-09-19",
+    "fado_type": "Discourtesy",
+    "allegation": "Action",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "943934",
+    "complaint_id": "202610013",
+    "complaint_date": "2026-09-19",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
     "officer_id": "983185",
     "complaint_id": "202610048",
     "complaint_date": "2026-09-11",
@@ -2184313,6 +2184785,30 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "982122",
+    "complaint_id": "202610070",
+    "complaint_date": "2026-09-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Alleged Victim Unavailable"
+  },
+  {
+    "officer_id": "971362",
+    "complaint_id": "202610077",
+    "complaint_date": "2026-09-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Alleged Victim Unavailable"
+  },
+  {
+    "officer_id": "971362",
+    "complaint_id": "202610077",
+    "complaint_date": "2026-09-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Alleged Victim Unavailable"
   },
   {
     "officer_id": "982934",
@@ -2184475,6 +2184971,70 @@
     "board_disposition": "Closed - Pending Litigation"
   },
   {
+    "officer_id": "954645",
+    "complaint_id": "202610093",
+    "complaint_date": "2026-09-06",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "968295",
+    "complaint_id": "202610093",
+    "complaint_date": "2026-09-06",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "936815",
+    "complaint_id": "202610094",
+    "complaint_date": "2026-09-07",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Alleged Victim Uncooperative"
+  },
+  {
+    "officer_id": "974172",
+    "complaint_id": "202610096",
+    "complaint_date": "2026-09-06",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "976720",
+    "complaint_id": "202610097",
+    "complaint_date": "2026-09-08",
+    "fado_type": "Force",
+    "allegation": "Hit against inanimate object",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "976720",
+    "complaint_id": "202610097",
+    "complaint_date": "2026-09-08",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "978877",
+    "complaint_id": "202610097",
+    "complaint_date": "2026-09-08",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "959359",
+    "complaint_id": "202610098",
+    "complaint_date": "2026-09-08",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
     "officer_id": "982073",
     "complaint_id": "202610099",
     "complaint_date": "2026-09-03",
@@ -2184539,6 +2185099,14 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "977654",
+    "complaint_id": "202610115",
+    "complaint_date": "2026-09-07",
+    "fado_type": "Force",
+    "allegation": "Gun pointed",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
     "officer_id": "975507",
     "complaint_id": "202610117",
     "complaint_date": "2026-08-28",
@@ -2184566,6 +2185134,54 @@
     "officer_id": "980960",
     "complaint_id": "202610117",
     "complaint_date": "2026-08-28",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "976633",
+    "complaint_id": "202610121",
+    "complaint_date": "2026-09-06",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "976633",
+    "complaint_id": "202610121",
+    "complaint_date": "2026-09-06",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "983264",
+    "complaint_id": "202610121",
+    "complaint_date": "2026-09-06",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "983628",
+    "complaint_id": "202610121",
+    "complaint_date": "2026-09-06",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "983770",
+    "complaint_id": "202610121",
+    "complaint_date": "2026-09-06",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "983770",
+    "complaint_id": "202610121",
+    "complaint_date": "2026-09-06",
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Closed - Pending Litigation"
@@ -2184593,6 +2185209,30 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Forcible Removal to Hospital",
     "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "970858",
+    "complaint_id": "202610188",
+    "complaint_date": "2026-09-13",
+    "fado_type": "Force",
+    "allegation": "Hit against inanimate object",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "984097",
+    "complaint_id": "202610191",
+    "complaint_date": "2026-09-18",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "984130",
+    "complaint_id": "202610191",
+    "complaint_date": "2026-09-18",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Complainant Unavailable"
   },
   {
     "officer_id": "970961",
@@ -2184633,6 +2185273,22 @@
     "fado_type": "Discourtesy",
     "allegation": "Word",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "982640",
+    "complaint_id": "202610269",
+    "complaint_date": "2026-09-19",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "977724",
+    "complaint_id": "202610297",
+    "complaint_date": "2026-09-20",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
   },
   {
     "officer_id": "950669",
@@ -2184859,6 +2185515,46 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "982350",
+    "complaint_id": "202610464",
+    "complaint_date": "2026-09-19",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "983316",
+    "complaint_id": "202610464",
+    "complaint_date": "2026-09-19",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "983316",
+    "complaint_id": "202610464",
+    "complaint_date": "2026-09-19",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "983089",
+    "complaint_id": "202610468",
+    "complaint_date": "2026-09-26",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "983089",
+    "complaint_id": "202610468",
+    "complaint_date": "2026-09-26",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
     "officer_id": "971770",
     "complaint_id": "202610483",
     "complaint_date": "2026-10-03",
@@ -2184923,6 +2185619,38 @@
     "board_disposition": "Complainant Uncooperative"
   },
   {
+    "officer_id": "959103",
+    "complaint_id": "202610512",
+    "complaint_date": "2026-10-01",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "959103",
+    "complaint_id": "202610512",
+    "complaint_date": "2026-10-01",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "959103",
+    "complaint_id": "202610512",
+    "complaint_date": "2026-10-01",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "959103",
+    "complaint_id": "202610512",
+    "complaint_date": "2026-10-01",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
     "officer_id": "980790",
     "complaint_id": "202610516",
     "complaint_date": "2026-10-03",
@@ -2184963,12 +2185691,28 @@
     "board_disposition": "Closed - Pending Litigation"
   },
   {
+    "officer_id": "982878",
+    "complaint_id": "202610582",
+    "complaint_date": "2026-07-07",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
     "officer_id": "980163",
     "complaint_id": "202610593",
     "complaint_date": "2026-10-05",
     "fado_type": "Discourtesy",
     "allegation": "Action",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "962980",
+    "complaint_id": "202610599",
+    "complaint_date": "2026-09-29",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
   },
   {
     "officer_id": "968635",
@@ -2184984,6 +2185728,14 @@
     "complaint_date": "2026-08-__",
     "fado_type": "Discourtesy",
     "allegation": "Word",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "975642",
+    "complaint_id": "202610601",
+    "complaint_date": "2026-09-25",
+    "fado_type": "Force",
+    "allegation": "Physical force",
     "board_disposition": "Complainant Unavailable"
   },
   {
@@ -2185091,6 +2185843,22 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "978733",
+    "complaint_id": "202610695",
+    "complaint_date": "2026-09-28",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "979397",
+    "complaint_id": "202610695",
+    "complaint_date": "2026-09-28",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
     "officer_id": "983373",
     "complaint_id": "202610702",
     "fado_type": "Abuse of Authority",
@@ -2185191,6 +2185959,30 @@
     "fado_type": "Force",
     "allegation": "Restricted Breathing",
     "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "956501",
+    "complaint_id": "202610777",
+    "complaint_date": "2026-09-22",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "961105",
+    "complaint_id": "202610777",
+    "complaint_date": "2026-09-22",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "961105",
+    "complaint_id": "202610777",
+    "complaint_date": "2026-09-22",
+    "fado_type": "Force",
+    "allegation": "Pepper spray",
+    "board_disposition": "Complainant Uncooperative"
   },
   {
     "officer_id": "974259",
@@ -2185414,6 +2186206,14 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "963468",
+    "complaint_id": "202610852",
+    "complaint_date": "2026-09-29",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
     "officer_id": "983373",
     "complaint_id": "202610854",
     "complaint_date": "2026-10-12",
@@ -2185454,6 +2186254,30 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "955764",
+    "complaint_id": "202610893",
+    "complaint_date": "2026-09-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Body Cavity Searches",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "955764",
+    "complaint_id": "202610893",
+    "complaint_date": "2026-09-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Frisk",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "955764",
+    "complaint_id": "202610893",
+    "complaint_date": "2026-09-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Strip-searched",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
     "officer_id": "948282",
     "complaint_id": "202610894",
     "fado_type": "Abuse of Authority",
@@ -2185475,6 +2186299,14 @@
     "fado_type": "Discourtesy",
     "allegation": "Word",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "978331",
+    "complaint_id": "202610902",
+    "complaint_date": "2026-07-04",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
   },
   {
     "officer_id": "949242",
@@ -2185795,6 +2186627,30 @@
     "fado_type": "Discourtesy",
     "allegation": "Other",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "977650",
+    "complaint_id": "202611182",
+    "complaint_date": "2026-10-09",
+    "fado_type": "Force",
+    "allegation": "Other",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "977650",
+    "complaint_id": "202611182",
+    "complaint_date": "2026-10-09",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "981559",
+    "complaint_id": "202611182",
+    "complaint_date": "2026-10-09",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
   },
   {
     "officer_id": "978136",
