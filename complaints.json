@@ -1597668,8 +1597668,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Unlawful Arrest",
     "board_disposition": "Substantiated (Charges)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Dismissed",
+    "penalty_desc": "Forfeit vacation 10 days / Command Discipline B"
   },
   {
     "officer_id": "967300",
@@ -1597678,8 +1597678,8 @@
     "fado_type": "Discourtesy",
     "allegation": "Word",
     "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Dismissed",
+    "penalty_desc": "Forfeit vacation 10 days / Command Discipline B"
   },
   {
     "officer_id": "967300",
@@ -1927518,8 +1927518,7 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Strip-searched",
     "board_disposition": "Substantiated (Charges)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Not guilty"
   },
   {
     "officer_id": "950381",
@@ -2108361,6 +2108360,86 @@
     "board_disposition": "Closed - Pending Litigation"
   },
   {
+    "officer_id": "932413",
+    "complaint_id": "202504867",
+    "complaint_date": "2025-04-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "953346",
+    "complaint_id": "202504867",
+    "complaint_date": "2025-04-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "953346",
+    "complaint_id": "202504867",
+    "complaint_date": "2025-04-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "953346",
+    "complaint_id": "202504867",
+    "complaint_date": "2025-04-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "953346",
+    "complaint_id": "202504867",
+    "complaint_date": "2025-04-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Retaliatory summons",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "953346",
+    "complaint_id": "202504867",
+    "complaint_date": "2025-04-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "953346",
+    "complaint_id": "202504867",
+    "complaint_date": "2025-04-30",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "953346",
+    "complaint_id": "202504867",
+    "complaint_date": "2025-04-30",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "975025",
+    "complaint_id": "202504867",
+    "complaint_date": "2025-04-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "975025",
+    "complaint_id": "202504867",
+    "complaint_date": "2025-04-30",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
     "officer_id": "970573",
     "complaint_id": "202504871",
     "complaint_date": "2025-05-06",
@@ -2108375,6 +2108454,62 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Other",
     "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "973921",
+    "complaint_id": "202504872",
+    "complaint_date": "2025-05-08",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "973921",
+    "complaint_id": "202504872",
+    "complaint_date": "2025-05-08",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "973921",
+    "complaint_id": "202504872",
+    "complaint_date": "2025-05-08",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "976583",
+    "complaint_id": "202504872",
+    "complaint_date": "2025-05-08",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "976583",
+    "complaint_id": "202504872",
+    "complaint_date": "2025-05-08",
+    "fado_type": "Force",
+    "allegation": "Handcuffs too tight",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "976583",
+    "complaint_id": "202504872",
+    "complaint_date": "2025-05-08",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "976583",
+    "complaint_id": "202504872",
+    "complaint_date": "2025-05-08",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
   },
   {
     "officer_id": "974638",
@@ -2110213,6 +2110348,62 @@
     "board_disposition": "Unfounded"
   },
   {
+    "officer_id": "934636",
+    "complaint_id": "202505039",
+    "complaint_date": "2025-05-22",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "934636",
+    "complaint_id": "202505039",
+    "complaint_date": "2025-05-22",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "966289",
+    "complaint_id": "202505039",
+    "complaint_date": "2025-05-22",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "966289",
+    "complaint_id": "202505039",
+    "complaint_date": "2025-05-22",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "976583",
+    "complaint_id": "202505039",
+    "complaint_date": "2025-05-22",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "976583",
+    "complaint_id": "202505039",
+    "complaint_date": "2025-05-22",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "976583",
+    "complaint_id": "202505039",
+    "complaint_date": "2025-05-22",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "938707",
     "complaint_id": "202505041",
     "complaint_date": "2024-06-05",
@@ -2110868,7 +2111059,9 @@
     "complaint_date": "2025-05-25",
     "fado_type": "Abuse of Authority",
     "allegation": "Frisk",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Formalized Training)"
   },
   {
     "officer_id": "959571",
@@ -2110900,7 +2111093,9 @@
     "complaint_date": "2025-05-25",
     "fado_type": "Abuse of Authority",
     "allegation": "Stop",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Formalized Training)"
   },
   {
     "officer_id": "959571",
@@ -2110908,7 +2111103,9 @@
     "complaint_date": "2025-05-25",
     "fado_type": "Abuse of Authority",
     "allegation": "Threat to damage/seize property",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Formalized Training)"
   },
   {
     "officer_id": "959571",
@@ -2112094,7 +2112291,9 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "929087",
@@ -2112102,7 +2112301,9 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide shield number",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "929087",
@@ -2112110,7 +2112311,9 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide shield number",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "959069",
@@ -2112190,7 +2112393,9 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "959705",
@@ -2112198,7 +2112403,9 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide shield number",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "959705",
@@ -2112206,7 +2112413,9 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide shield number",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "961953",
@@ -2113144,7 +2113353,9 @@
     "complaint_date": "2025-06-01",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Formalized Training)"
   },
   {
     "officer_id": "975758",
@@ -2113160,7 +2113371,9 @@
     "complaint_date": "2025-06-01",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Formalized Training)"
   },
   {
     "officer_id": "976476",
@@ -2113168,7 +2113381,9 @@
     "complaint_date": "2025-06-01",
     "fado_type": "Abuse of Authority",
     "allegation": "Threat re: removal to hospital",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Formalized Training)"
   },
   {
     "officer_id": "976476",
@@ -2113924,7 +2114139,9 @@
     "complaint_date": "2025-05-28",
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to provide RTKA card",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day)"
   },
   {
     "officer_id": "950419",
@@ -2113972,7 +2114189,9 @@
     "complaint_date": "2025-05-28",
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to provide RTKA card",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Formalized Training)"
   },
   {
     "officer_id": "975194",
@@ -2114240,7 +2114459,9 @@
     "complaint_date": "2025-05-24",
     "fado_type": "Discourtesy",
     "allegation": "Word",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day)"
   },
   {
     "officer_id": "975769",
@@ -2114256,7 +2114477,9 @@
     "complaint_date": "2025-05-24",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Resigned",
+    "penalty_desc": "Resigned"
   },
   {
     "officer_id": "980632",
@@ -2114264,7 +2114487,9 @@
     "complaint_date": "2025-05-24",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Resigned",
+    "penalty_desc": "Resigned"
   },
   {
     "officer_id": "980632",
@@ -2114288,7 +2114513,9 @@
     "complaint_date": "2025-05-24",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "980710",
@@ -2115516,7 +2115743,9 @@
     "complaint_date": "2025-05-28",
     "fado_type": "Discourtesy",
     "allegation": "Word",
-    "board_disposition": "Substantiated (Command Discipline B)"
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 6 days)"
   },
   {
     "officer_id": "966700",
@@ -2116376,7 +2116605,9 @@
     "complaint_date": "2025-06-06",
     "fado_type": "Discourtesy",
     "allegation": "Word",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "955025",
@@ -2116767,6 +2116998,14 @@
     "board_disposition": "Within NYPD Guidelines"
   },
   {
+    "officer_id": "955104",
+    "complaint_id": "202505667",
+    "complaint_date": "2025-06-08",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "936386",
     "complaint_id": "202505673",
     "complaint_date": "2025-06-06",
@@ -2116929,6 +2117168,14 @@
     "board_disposition": "Complaint Withdrawn"
   },
   {
+    "officer_id": "962661",
+    "complaint_id": "202505696",
+    "complaint_date": "2025-06-08",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unable to Determine"
+  },
+  {
     "officer_id": "960225",
     "complaint_id": "202505702",
     "complaint_date": "2025-06-09",
@@ -2116985,6 +2117232,46 @@
     "board_disposition": "Substantiated (Formalized Training)"
   },
   {
+    "officer_id": "959372",
+    "complaint_id": "202505729",
+    "complaint_date": "2025-06-03",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to obtain medical treatment",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "971643",
+    "complaint_id": "202505729",
+    "complaint_date": "2025-06-03",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "971643",
+    "complaint_id": "202505729",
+    "complaint_date": "2025-06-03",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "972763",
+    "complaint_id": "202505729",
+    "complaint_date": "2025-06-03",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "972763",
+    "complaint_id": "202505729",
+    "complaint_date": "2025-06-03",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "883265",
     "complaint_id": "202505739",
     "complaint_date": "2025-06-09",
@@ -2117038,7 +2117325,9 @@
     "complaint_date": "2025-06-11",
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to provide RTKA card",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "No Disciplinary Action-DUP",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "962305",
@@ -2117046,7 +2117335,9 @@
     "complaint_date": "2025-06-11",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "962305",
@@ -2117070,7 +2117361,9 @@
     "complaint_date": "2025-06-11",
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to provide RTKA card",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "No Disciplinary Action-DUP",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "968981",
@@ -2117078,7 +2117371,9 @@
     "complaint_date": "2025-06-11",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "968981",
@@ -2117097,12 +2117392,22 @@
     "board_disposition": "Within NYPD Guidelines"
   },
   {
+    "officer_id": "977228",
+    "complaint_id": "202505744",
+    "complaint_date": "2025-06-08",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "961351",
     "complaint_id": "202505747",
     "complaint_date": "2025-06-05",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide name",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day)"
   },
   {
     "officer_id": "961351",
@@ -2117110,7 +2117415,9 @@
     "complaint_date": "2025-06-05",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide shield number",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day)"
   },
   {
     "officer_id": "961351",
@@ -2117207,6 +2117514,14 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "979014",
+    "complaint_id": "202505766",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Within NYPD Guidelines"
   },
   {
     "officer_id": "933984",
@@ -2117359,6 +2117674,78 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Vehicle stop",
     "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "951612",
+    "complaint_id": "202505805",
+    "complaint_date": "2025-06-11",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "951687",
+    "complaint_id": "202505805",
+    "complaint_date": "2025-06-11",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "951687",
+    "complaint_id": "202505805",
+    "complaint_date": "2025-06-11",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "951687",
+    "complaint_id": "202505805",
+    "complaint_date": "2025-06-11",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "951687",
+    "complaint_id": "202505805",
+    "complaint_date": "2025-06-11",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "951687",
+    "complaint_id": "202505805",
+    "complaint_date": "2025-06-11",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "951687",
+    "complaint_id": "202505805",
+    "complaint_date": "2025-06-11",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "955788",
+    "complaint_id": "202505805",
+    "complaint_date": "2025-06-11",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978326",
+    "complaint_id": "202505805",
+    "complaint_date": "2025-06-11",
+    "fado_type": "Force",
+    "allegation": "Handcuffs too tight",
+    "board_disposition": "Unable to Determine"
   },
   {
     "officer_id": "964200",
@@ -2117545,6 +2117932,14 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "977132",
+    "complaint_id": "202505824",
+    "complaint_date": "2025-06-12",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Unable to Determine"
+  },
+  {
     "officer_id": "922194",
     "complaint_id": "202505826",
     "complaint_date": "2025-05-19",
@@ -2117559,6 +2117954,30 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of arrest",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "972305",
+    "complaint_id": "202505828",
+    "complaint_date": "2025-06-06",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "974113",
+    "complaint_id": "202505828",
+    "complaint_date": "2025-06-06",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "979729",
+    "complaint_id": "202505828",
+    "complaint_date": "2025-06-06",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Seizure of property",
+    "board_disposition": "Unable to Determine"
   },
   {
     "officer_id": "951507",
@@ -2118059,6 +2118478,54 @@
     "board_disposition": "Unfounded"
   },
   {
+    "officer_id": "977978",
+    "complaint_id": "202505878",
+    "complaint_date": "2025-06-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "977978",
+    "complaint_id": "202505878",
+    "complaint_date": "2025-06-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "977978",
+    "complaint_id": "202505878",
+    "complaint_date": "2025-06-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978072",
+    "complaint_id": "202505878",
+    "complaint_date": "2025-06-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "978072",
+    "complaint_id": "202505878",
+    "complaint_date": "2025-06-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "978072",
+    "complaint_id": "202505878",
+    "complaint_date": "2025-06-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "938197",
     "complaint_id": "202505880",
     "complaint_date": "2025-06-13",
@@ -2118355,6 +2118822,22 @@
     "penalty_desc": "APU - Decision Pending"
   },
   {
+    "officer_id": "950580",
+    "complaint_id": "202505888",
+    "complaint_date": "2025-06-11",
+    "fado_type": "Force",
+    "allegation": "Handcuffs too tight",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "950580",
+    "complaint_id": "202505888",
+    "complaint_date": "2025-06-11",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unable to Determine"
+  },
+  {
     "officer_id": "942284",
     "complaint_id": "202505893",
     "complaint_date": "2025-06-15",
@@ -2118553,6 +2119036,94 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Vehicle stop",
     "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "945429",
+    "complaint_id": "202505908",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Unlawful Summons",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "945429",
+    "complaint_id": "202505908",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "945429",
+    "complaint_id": "202505908",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "945429",
+    "complaint_id": "202505908",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "945429",
+    "complaint_id": "202505908",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "953229",
+    "complaint_id": "202505908",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Unlawful Summons",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "978793",
+    "complaint_id": "202505908",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Unlawful Summons",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "980769",
+    "complaint_id": "202505908",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "980769",
+    "complaint_id": "202505908",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Substantiated (Command Discipline B)"
+  },
+  {
+    "officer_id": "980769",
+    "complaint_id": "202505908",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Unfounded"
   },
   {
     "officer_id": "938653",
@@ -2119167,6 +2119738,110 @@
     "board_disposition": "Alleged Victim Unavailable"
   },
   {
+    "officer_id": "955886",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "955886",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "955886",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "955886",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "955886",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "964546",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "964546",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "965635",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "967799",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "967799",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "967799",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "972796",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "973448",
+    "complaint_id": "202505980",
+    "complaint_date": "2025-05-25",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "969211",
     "complaint_id": "202505981",
     "complaint_date": "2025-06-16",
@@ -2119237,6 +2119912,38 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Seizure of property",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "961646",
+    "complaint_id": "202505990",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Frisk",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "961646",
+    "complaint_id": "202505990",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "961646",
+    "complaint_id": "202505990",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "961646",
+    "complaint_id": "202505990",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
   },
   {
     "officer_id": "973677",
@@ -2120673,6 +2121380,46 @@
     "board_disposition": "Unable to Determine"
   },
   {
+    "officer_id": "978310",
+    "complaint_id": "202506117",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Frisk",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "978310",
+    "complaint_id": "202506117",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "978310",
+    "complaint_id": "202506117",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Question",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "978310",
+    "complaint_id": "202506117",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide shield number",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "978310",
+    "complaint_id": "202506117",
+    "complaint_date": "2025-06-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
     "officer_id": "954679",
     "complaint_id": "202506121",
     "complaint_date": "2025-06-20",
@@ -2120955,6 +2121702,38 @@
     "board_disposition": "Within NYPD Guidelines"
   },
   {
+    "officer_id": "967025",
+    "complaint_id": "202506139",
+    "complaint_date": "2025-06-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "967025",
+    "complaint_id": "202506139",
+    "complaint_date": "2025-06-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "967025",
+    "complaint_id": "202506139",
+    "complaint_date": "2025-06-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Search (of person)",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "967025",
+    "complaint_id": "202506139",
+    "complaint_date": "2025-06-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
     "officer_id": "957172",
     "complaint_id": "202506140",
     "complaint_date": "2025-05-25",
@@ -2121057,6 +2121836,70 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "948621",
+    "complaint_id": "202506159",
+    "complaint_date": "2025-06-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Entry of Premises",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "948621",
+    "complaint_id": "202506159",
+    "complaint_date": "2025-06-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "948621",
+    "complaint_id": "202506159",
+    "complaint_date": "2025-06-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "948621",
+    "complaint_id": "202506159",
+    "complaint_date": "2025-06-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Search of Premises",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "954726",
+    "complaint_id": "202506159",
+    "complaint_date": "2025-06-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Entry of Premises",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "954726",
+    "complaint_id": "202506159",
+    "complaint_date": "2025-06-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "954726",
+    "complaint_id": "202506159",
+    "complaint_date": "2025-06-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "954726",
+    "complaint_id": "202506159",
+    "complaint_date": "2025-06-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Search of Premises",
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "929740",
@@ -2122240,7 +2123083,9 @@
     "complaint_date": "2025-06-25",
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to provide RTKA card",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "969955",
@@ -2122515,6 +2123360,86 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of arrest",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "963663",
+    "complaint_id": "202506329",
+    "complaint_date": "2025-06-21",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "969390",
+    "complaint_id": "202506329",
+    "complaint_date": "2025-06-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "974943",
+    "complaint_id": "202506329",
+    "complaint_date": "2025-06-21",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "974943",
+    "complaint_id": "202506329",
+    "complaint_date": "2025-06-21",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "974943",
+    "complaint_id": "202506329",
+    "complaint_date": "2025-06-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "974943",
+    "complaint_id": "202506329",
+    "complaint_date": "2025-06-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "976708",
+    "complaint_id": "202506329",
+    "complaint_date": "2025-06-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "976920",
+    "complaint_id": "202506329",
+    "complaint_date": "2025-06-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "976920",
+    "complaint_id": "202506329",
+    "complaint_date": "2025-06-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978176",
+    "complaint_id": "202506329",
+    "complaint_date": "2025-06-21",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "965729",
@@ -2123611,6 +2124536,298 @@
     "board_disposition": "Unfounded"
   },
   {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Unlawful Arrest",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Unlawful Arrest",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Unlawful Summons",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Unlawful Summons",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "944614",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Unlawful Summons",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Unlawful Summons",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "979052",
+    "complaint_id": "202506449",
+    "complaint_date": "2025-06-15",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
     "officer_id": "971452",
     "complaint_id": "202506452",
     "complaint_date": "2025-06-30",
@@ -2123633,6 +2124850,72 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Vehicle stop",
     "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "973167",
+    "complaint_id": "202506455",
+    "complaint_date": "2025-06-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "973167",
+    "complaint_id": "202506455",
+    "complaint_date": "2025-06-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "973167",
+    "complaint_id": "202506455",
+    "complaint_date": "2025-06-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "973167",
+    "complaint_id": "202506455",
+    "complaint_date": "2025-06-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Question",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "973167",
+    "complaint_id": "202506455",
+    "complaint_date": "2025-06-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "973167",
+    "complaint_id": "202506455",
+    "complaint_date": "2025-06-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle search",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "973167",
+    "complaint_id": "202506455",
+    "complaint_date": "2025-06-30",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
   },
   {
     "officer_id": "955535",
@@ -2124856,7 +2126139,9 @@
     "complaint_date": "2025-05-27",
     "fado_type": "Abuse of Authority",
     "allegation": "Entry of Premises",
-    "board_disposition": "Substantiated (Command Discipline B)"
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Formalized Training)"
   },
   {
     "officer_id": "966616",
@@ -2126330,6 +2127615,54 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "954354",
+    "complaint_id": "202506785",
+    "complaint_date": "2025-06-28",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "954354",
+    "complaint_id": "202506785",
+    "complaint_date": "2025-06-28",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "965287",
+    "complaint_id": "202506785",
+    "complaint_date": "2025-06-28",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "965287",
+    "complaint_id": "202506785",
+    "complaint_date": "2025-06-28",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "965331",
+    "complaint_id": "202506785",
+    "complaint_date": "2025-06-28",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "965331",
+    "complaint_id": "202506785",
+    "complaint_date": "2025-06-28",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
     "officer_id": "975198",
     "complaint_id": "202506791",
     "complaint_date": "2025-06-04",
@@ -2126749,6 +2128082,70 @@
     "complaint_date": "2025-03-01",
     "fado_type": "Force",
     "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "953221",
+    "complaint_id": "202506829",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "953221",
+    "complaint_id": "202506829",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide name",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "953221",
+    "complaint_id": "202506829",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Force",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "954738",
+    "complaint_id": "202506829",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "954738",
+    "complaint_id": "202506829",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Formalized Training)"
+  },
+  {
+    "officer_id": "954738",
+    "complaint_id": "202506829",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "954738",
+    "complaint_id": "202506829",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "954738",
+    "complaint_id": "202506829",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Force",
+    "allegation": "Handcuffs too tight",
     "board_disposition": "Unfounded"
   },
   {
@@ -2127408,6 +2128805,54 @@
     "board_disposition": "Closed - Pending Litigation"
   },
   {
+    "officer_id": "969939",
+    "complaint_id": "202506939",
+    "complaint_date": "2025-07-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide name",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "969939",
+    "complaint_id": "202506939",
+    "complaint_date": "2025-07-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide shield number",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "974659",
+    "complaint_id": "202506939",
+    "complaint_date": "2025-07-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "974659",
+    "complaint_id": "202506939",
+    "complaint_date": "2025-07-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Question",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "974659",
+    "complaint_id": "202506939",
+    "complaint_date": "2025-07-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide name",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "974659",
+    "complaint_id": "202506939",
+    "complaint_date": "2025-07-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide shield number",
+    "board_disposition": "Unable to Determine"
+  },
+  {
     "officer_id": "948517",
     "complaint_id": "202506940",
     "complaint_date": "2025-07-11",
@@ -2127486,6 +2128931,46 @@
     "board_disposition": "Substantiated (Charges)",
     "nypd_disposition": "APU - Decision Pending",
     "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "947995",
+    "complaint_id": "202506949",
+    "complaint_date": "2025-07-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "967554",
+    "complaint_id": "202506949",
+    "complaint_date": "2025-07-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Entry of Premises",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "967554",
+    "complaint_id": "202506949",
+    "complaint_date": "2025-07-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "967554",
+    "complaint_id": "202506949",
+    "complaint_date": "2025-07-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "969307",
+    "complaint_id": "202506949",
+    "complaint_date": "2025-07-15",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "967249",
@@ -2128062,6 +2129547,22 @@
     "board_disposition": "Closed - Pending Litigation"
   },
   {
+    "officer_id": "964544",
+    "complaint_id": "202506982",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "964544",
+    "complaint_id": "202506982",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "957608",
     "complaint_id": "202506984",
     "complaint_date": "2025-06-09",
@@ -2128270,6 +2129771,70 @@
     "board_disposition": "Within NYPD Guidelines"
   },
   {
+    "officer_id": "971208",
+    "complaint_id": "202506993",
+    "complaint_date": "2025-07-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "971208",
+    "complaint_id": "202506993",
+    "complaint_date": "2025-07-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle search",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "971208",
+    "complaint_id": "202506993",
+    "complaint_date": "2025-07-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "972823",
+    "complaint_id": "202506993",
+    "complaint_date": "2025-07-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "972823",
+    "complaint_id": "202506993",
+    "complaint_date": "2025-07-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Question",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "972823",
+    "complaint_id": "202506993",
+    "complaint_date": "2025-07-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Search (of person)",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "972823",
+    "complaint_id": "202506993",
+    "complaint_date": "2025-07-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle search",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "972823",
+    "complaint_id": "202506993",
+    "complaint_date": "2025-07-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "980362",
     "complaint_id": "202506995",
     "complaint_date": "2025-06-13",
@@ -2128380,6 +2129945,22 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide shield number",
     "board_disposition": "Substantiated (Formalized Training)"
+  },
+  {
+    "officer_id": "973569",
+    "complaint_id": "202507001",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "973569",
+    "complaint_id": "202507001",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unable to Determine"
   },
   {
     "officer_id": "976882",
@@ -2129010,6 +2130591,38 @@
     "board_disposition": "Within NYPD Guidelines"
   },
   {
+    "officer_id": "958471",
+    "complaint_id": "202507032",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "958471",
+    "complaint_id": "202507032",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "972858",
+    "complaint_id": "202507032",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "973108",
+    "complaint_id": "202507032",
+    "complaint_date": "2025-06-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Unfounded"
+  },
+  {
     "officer_id": "940832",
     "complaint_id": "202507035",
     "complaint_date": "2025-06-13",
@@ -2129120,6 +2130733,42 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "978256",
+    "complaint_id": "202507055",
+    "complaint_date": "2025-07-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "978256",
+    "complaint_id": "202507055",
+    "complaint_date": "2025-07-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to obtain medical treatment",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "980187",
+    "complaint_id": "202507055",
+    "complaint_date": "2025-07-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "980187",
+    "complaint_id": "202507055",
+    "complaint_date": "2025-07-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to obtain medical treatment",
+    "board_disposition": "Unable to Determine"
   },
   {
     "officer_id": "958699",
@@ -2130098,6 +2131747,190 @@
     "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
+    "officer_id": "939951",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "939951",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Untruthful Statement",
+    "allegation": "False official statement",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "940995",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to obtain medical treatment",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "946251",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "946251",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "946251",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "946251",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "946251",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Discourtesy",
+    "allegation": "Action",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "946251",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "946251",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "946310",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "946310",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Discourtesy",
+    "allegation": "Action",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "953969",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "953969",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "959795",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Entry of Premises",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "959795",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "959795",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to show search warrant",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "959795",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to show search warrant",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "959795",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Search of Premises",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "963079",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Frisk",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "972138",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "972138",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "972138",
+    "complaint_id": "202507239",
+    "complaint_date": "2025-07-10",
+    "fado_type": "Discourtesy",
+    "allegation": "Action",
+    "board_disposition": "Unable to Determine"
+  },
+  {
     "officer_id": "961550",
     "complaint_id": "202507243",
     "complaint_date": "2025-07-05",
@@ -2130654,6 +2132487,118 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "959638",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "959638",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978462",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978462",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "978462",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978462",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978462",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978462",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978462",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978462",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "978462",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978462",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978462",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "978462",
+    "complaint_id": "202507303",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Unable to Determine"
+  },
+  {
     "officer_id": "973948",
     "complaint_id": "202507311",
     "complaint_date": "2025-07-23",
@@ -2130707,6 +2132652,30 @@
     "complaint_date": "2025-03-31",
     "fado_type": "Force",
     "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "949106",
+    "complaint_id": "202507324",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "949106",
+    "complaint_id": "202507324",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "976039",
+    "complaint_id": "202507324",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
     "board_disposition": "Within NYPD Guidelines"
   },
   {
@@ -2130917,6 +2132886,22 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "955958",
+    "complaint_id": "202507380",
+    "complaint_date": "2025-07-26",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Entry of Premises",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "961919",
+    "complaint_id": "202507380",
+    "complaint_date": "2025-07-26",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Entry of Premises",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "948442",
     "complaint_id": "202507382",
     "complaint_date": "2025-07-25",
@@ -2130989,6 +2132974,30 @@
     "board_disposition": "Alleged Victim Uncooperative"
   },
   {
+    "officer_id": "966905",
+    "complaint_id": "202507396",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "973048",
+    "complaint_id": "202507396",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Seizure of property",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "973048",
+    "complaint_id": "202507396",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle search",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "973117",
     "complaint_id": "202507399",
     "complaint_date": "2025-07-27",
@@ -2131029,6 +2133038,22 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "961646",
+    "complaint_id": "202507403",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "980027",
+    "complaint_id": "202507403",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
     "officer_id": "976381",
     "complaint_id": "202507405",
     "complaint_date": "2025-06-07",
@@ -2131043,6 +2133068,38 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "968992",
+    "complaint_id": "202507408",
+    "complaint_date": "2025-07-26",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "968992",
+    "complaint_id": "202507408",
+    "complaint_date": "2025-07-26",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "973387",
+    "complaint_id": "202507408",
+    "complaint_date": "2025-07-26",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "973387",
+    "complaint_id": "202507408",
+    "complaint_date": "2025-07-26",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Within NYPD Guidelines"
   },
   {
     "officer_id": "956376",
@@ -2131325,6 +2133382,30 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "973645",
+    "complaint_id": "202507432",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "973645",
+    "complaint_id": "202507432",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "973645",
+    "complaint_id": "202507432",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unable to Determine"
+  },
+  {
     "officer_id": "948396",
     "complaint_id": "202507436",
     "complaint_date": "2025-07-22",
@@ -2131473,6 +2133554,70 @@
     "penalty_desc": "APU - Decision Pending"
   },
   {
+    "officer_id": "967640",
+    "complaint_id": "202507450",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "967640",
+    "complaint_id": "202507450",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "974249",
+    "complaint_id": "202507450",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "970155",
+    "complaint_id": "202507461",
+    "complaint_date": "2025-07-26",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "970155",
+    "complaint_id": "202507461",
+    "complaint_date": "2025-07-26",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "970155",
+    "complaint_id": "202507461",
+    "complaint_date": "2025-07-26",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "970155",
+    "complaint_id": "202507461",
+    "complaint_date": "2025-07-26",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "977710",
+    "complaint_id": "202507461",
+    "complaint_date": "2025-07-26",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "973984",
     "complaint_id": "202507467",
     "complaint_date": "2025-07-06",
@@ -2131511,6 +2133656,78 @@
     "fado_type": "Discourtesy",
     "allegation": "Action",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "980129",
+    "complaint_id": "202507473",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "980129",
+    "complaint_id": "202507473",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "980141",
+    "complaint_id": "202507473",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "980141",
+    "complaint_id": "202507473",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "980141",
+    "complaint_id": "202507473",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "943757",
+    "complaint_id": "202507481",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide name",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "943757",
+    "complaint_id": "202507481",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide shield number",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "951029",
+    "complaint_id": "202507481",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide shield number",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "961872",
+    "complaint_id": "202507481",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Within NYPD Guidelines"
   },
   {
     "officer_id": "967375",
@@ -2132015,6 +2134232,30 @@
     "fado_type": "Discourtesy",
     "allegation": "Word",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "969342",
+    "complaint_id": "202507539",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "975596",
+    "complaint_id": "202507539",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "980510",
+    "complaint_id": "202507539",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
   },
   {
     "officer_id": "980221",
@@ -2133584,6 +2135825,102 @@
     "board_disposition": "Within NYPD Guidelines"
   },
   {
+    "officer_id": "960976",
+    "complaint_id": "202507968",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "960976",
+    "complaint_id": "202507968",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "968060",
+    "complaint_id": "202507968",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Strip-searched",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "973994",
+    "complaint_id": "202507968",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "973994",
+    "complaint_id": "202507968",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "973994",
+    "complaint_id": "202507968",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "948938",
+    "complaint_id": "202507972",
+    "complaint_date": "2025-08-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "963837",
+    "complaint_id": "202507972",
+    "complaint_date": "2025-08-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "963837",
+    "complaint_id": "202507972",
+    "complaint_date": "2025-08-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "963837",
+    "complaint_id": "202507972",
+    "complaint_date": "2025-08-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "963837",
+    "complaint_id": "202507972",
+    "complaint_date": "2025-08-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle search",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "966491",
+    "complaint_id": "202507972",
+    "complaint_date": "2025-08-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
     "officer_id": "976587",
     "complaint_id": "202507986",
     "complaint_date": "2025-07-04",
@@ -2134726,6 +2137063,14 @@
     "board_disposition": "Complainant Uncooperative"
   },
   {
+    "officer_id": "975863",
+    "complaint_id": "202508063",
+    "complaint_date": "2025-06-07",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "954553",
     "complaint_id": "202508075",
     "complaint_date": "2025-06-20",
@@ -2134828,6 +2137173,180 @@
     "fado_type": "Force",
     "allegation": "Vehicle",
     "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "940008",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "940008",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Interference with recording",
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "940008",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "940008",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Unlawful Arrest",
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "940008",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "955135",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "955135",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Substantiated (Formalized Training)"
+  },
+  {
+    "officer_id": "955135",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "955785",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "955785",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Substantiated (Formalized Training)"
+  },
+  {
+    "officer_id": "955785",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "966057",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "966057",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Interference with recording",
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "966057",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "966057",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "966057",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "966057",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "966057",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "966057",
+    "complaint_id": "202508094",
+    "complaint_date": "2025-08-16",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Unable to Determine"
   },
   {
     "officer_id": "949716",
@@ -2136877,7 +2139396,9 @@
     "complaint_date": "2025-07-10",
     "fado_type": "Abuse of Authority",
     "allegation": "Entry of Premises",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "957561",
@@ -2136893,7 +2139414,9 @@
     "complaint_date": "2025-07-10",
     "fado_type": "Abuse of Authority",
     "allegation": "Search of Premises",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "977812",
@@ -2138254,6 +2140777,46 @@
     "board_disposition": "Closed - Pending Litigation"
   },
   {
+    "officer_id": "964429",
+    "complaint_id": "202508301",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Frisk",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "964429",
+    "complaint_id": "202508301",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Search (of person)",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "964429",
+    "complaint_id": "202508301",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "971945",
+    "complaint_id": "202508301",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Question",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "971945",
+    "complaint_id": "202508301",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
     "officer_id": "964280",
     "complaint_id": "202508302",
     "complaint_date": "2025-07-24",
@@ -2138475,7 +2141038,9 @@
     "complaint_date": "2025-05-10",
     "fado_type": "Abuse of Authority",
     "allegation": "Vehicle search",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "975569",
@@ -2138820,6 +2141385,110 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "963953",
+    "complaint_id": "202508358",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Seizure of property",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "975862",
+    "complaint_id": "202508358",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Handcuffs too tight",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "975862",
+    "complaint_id": "202508358",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "967361",
+    "complaint_id": "202508359",
+    "complaint_date": "2025-07-24",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "967361",
+    "complaint_id": "202508359",
+    "complaint_date": "2025-07-24",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "969342",
+    "complaint_id": "202508359",
+    "complaint_date": "2025-07-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "969342",
+    "complaint_id": "202508359",
+    "complaint_date": "2025-07-24",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "969342",
+    "complaint_id": "202508359",
+    "complaint_date": "2025-07-24",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "969342",
+    "complaint_id": "202508359",
+    "complaint_date": "2025-07-24",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "969342",
+    "complaint_id": "202508359",
+    "complaint_date": "2025-07-24",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "970506",
+    "complaint_id": "202508359",
+    "complaint_date": "2025-07-24",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "971126",
+    "complaint_id": "202508359",
+    "complaint_date": "2025-07-24",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "971126",
+    "complaint_id": "202508359",
+    "complaint_date": "2025-07-24",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
   },
   {
     "officer_id": "976324",
@@ -2139688,6 +2142357,22 @@
     "board_disposition": "Closed - Pending Litigation"
   },
   {
+    "officer_id": "962282",
+    "complaint_id": "202508418",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "978257",
+    "complaint_id": "202508418",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to process civilian complaint",
+    "board_disposition": "Substantiated (Formalized Training)"
+  },
+  {
     "officer_id": "975138",
     "complaint_id": "202508419",
     "complaint_date": "2025-07-20",
@@ -2139794,6 +2142479,14 @@
     "board_disposition": "Substantiated (Command Discipline A)",
     "nypd_disposition": "Resigned",
     "penalty_desc": "Resigned"
+  },
+  {
+    "officer_id": "936213",
+    "complaint_id": "202508424",
+    "complaint_date": "2025-07-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Miscellaneous - Subject Retired"
   },
   {
     "officer_id": "969499",
@@ -2140194,6 +2142887,46 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "970930",
+    "complaint_id": "202508464",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "970930",
+    "complaint_id": "202508464",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "970930",
+    "complaint_id": "202508464",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Substantiated (Formalized Training)"
+  },
+  {
+    "officer_id": "970930",
+    "complaint_id": "202508464",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "979462",
+    "complaint_id": "202508464",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
   },
   {
     "officer_id": "969836",
@@ -2140796,6 +2143529,46 @@
     "board_disposition": "Complainant Uncooperative"
   },
   {
+    "officer_id": "957246",
+    "complaint_id": "202508564",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Frisk",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "957246",
+    "complaint_id": "202508564",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle search",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "957246",
+    "complaint_id": "202508564",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "971328",
+    "complaint_id": "202508564",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "972684",
+    "complaint_id": "202508564",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
     "officer_id": "971609",
     "complaint_id": "202508575",
     "complaint_date": "2025-08-25",
@@ -2140842,6 +2143615,62 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "967554",
+    "complaint_id": "202508581",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Entry of Premises",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "967554",
+    "complaint_id": "202508581",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "967554",
+    "complaint_id": "202508581",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "967554",
+    "complaint_id": "202508581",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Search of Premises",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "967554",
+    "complaint_id": "202508581",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Formalized Training)"
+  },
+  {
+    "officer_id": "967554",
+    "complaint_id": "202508581",
+    "complaint_date": "2025-08-20",
+    "fado_type": "Offensive Language",
+    "allegation": "Gender",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "979399",
+    "complaint_id": "202508597",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to process civilian complaint",
+    "board_disposition": "Substantiated (Formalized Training)"
   },
   {
     "officer_id": "958371",
@@ -2140898,6 +2143727,110 @@
     "fado_type": "Discourtesy",
     "allegation": "Word",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "943349",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "979678",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Miscellaneous - Subject Terminated"
+  },
+  {
+    "officer_id": "979678",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Miscellaneous - Subject Terminated"
+  },
+  {
+    "officer_id": "979678",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide name",
+    "board_disposition": "Miscellaneous - Subject Terminated"
+  },
+  {
+    "officer_id": "979678",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide shield number",
+    "board_disposition": "Miscellaneous - Subject Terminated"
+  },
+  {
+    "officer_id": "979678",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Miscellaneous - Subject Terminated"
+  },
+  {
+    "officer_id": "979678",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Miscellaneous - Subject Terminated"
+  },
+  {
+    "officer_id": "979678",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Miscellaneous - Subject Terminated"
+  },
+  {
+    "officer_id": "979678",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Miscellaneous - Subject Terminated"
+  },
+  {
+    "officer_id": "981672",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "981672",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "981672",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide name",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "981672",
+    "complaint_id": "202508613",
+    "complaint_date": "2025-08-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide shield number",
+    "board_disposition": "Unfounded"
   },
   {
     "officer_id": "948237",
@@ -2141273,6 +2144206,54 @@
     "officer_id": "968943",
     "complaint_id": "202508709",
     "complaint_date": "2025-06-14",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "961844",
+    "complaint_id": "202508710",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "967237",
+    "complaint_id": "202508710",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Entry of Premises",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "967237",
+    "complaint_id": "202508710",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "968046",
+    "complaint_id": "202508710",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Entry of Premises",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "968046",
+    "complaint_id": "202508710",
+    "complaint_date": "2025-07-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "969662",
+    "complaint_id": "202508710",
+    "complaint_date": "2025-07-27",
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Within NYPD Guidelines"
@@ -2141693,7 +2144674,9 @@
     "complaint_date": "2025-06-10",
     "fado_type": "Abuse of Authority",
     "allegation": "Property damaged",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "No Disciplinary Action-DUP",
+    "penalty_desc": "No penalty"
   },
   {
     "officer_id": "949092",
@@ -2142176,6 +2145159,52 @@
     "board_disposition": "Within NYPD Guidelines"
   },
   {
+    "officer_id": "952894",
+    "complaint_id": "202508912",
+    "complaint_date": "2025-08-14",
+    "fado_type": "Discourtesy",
+    "allegation": "Action",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "959184",
+    "complaint_id": "202508912",
+    "complaint_date": "2025-08-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Interference with recording",
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "959184",
+    "complaint_id": "202508912",
+    "complaint_date": "2025-08-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "959184",
+    "complaint_id": "202508912",
+    "complaint_date": "2025-08-14",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "959184",
+    "complaint_id": "202508912",
+    "complaint_date": "2025-08-14",
+    "fado_type": "Force",
+    "allegation": "Other blunt instrument as a club",
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
     "officer_id": "929774",
     "complaint_id": "202508914",
     "complaint_date": "2025-07-19",
@@ -2142400,6 +2145429,60 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "972509",
+    "complaint_id": "202508953",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "972509",
+    "complaint_id": "202508953",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "972509",
+    "complaint_id": "202508953",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "972509",
+    "complaint_id": "202508953",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "972509",
+    "complaint_id": "202508953",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Offensive Language",
+    "allegation": "Disability",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "972509",
+    "complaint_id": "202508953",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Offensive Language",
+    "allegation": "Gender",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
     "officer_id": "948203",
     "complaint_id": "202508955",
     "complaint_date": "2024-12-07",
@@ -2142470,6 +2145553,14 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "960290",
+    "complaint_id": "202508976",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "956185",
@@ -2142978,6 +2146069,70 @@
     "board_disposition": "Closed - Pending Litigation"
   },
   {
+    "officer_id": "960132",
+    "complaint_id": "202509172",
+    "complaint_date": "2025-07-12",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "960132",
+    "complaint_id": "202509172",
+    "complaint_date": "2025-07-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "960132",
+    "complaint_id": "202509172",
+    "complaint_date": "2025-07-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "963033",
+    "complaint_id": "202509172",
+    "complaint_date": "2025-07-12",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "963033",
+    "complaint_id": "202509172",
+    "complaint_date": "2025-07-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "963033",
+    "complaint_id": "202509172",
+    "complaint_date": "2025-07-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "975207",
+    "complaint_id": "202509172",
+    "complaint_date": "2025-07-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "975207",
+    "complaint_id": "202509172",
+    "complaint_date": "2025-07-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "924166",
     "complaint_id": "202509175",
     "complaint_date": "2025-08-25",
@@ -2143126,6 +2146281,14 @@
     "fado_type": "Force",
     "allegation": "Restricted Breathing",
     "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "950158",
+    "complaint_id": "202509187",
+    "complaint_date": "2025-08-21",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide shield number",
+    "board_disposition": "Substantiated (Command Discipline A)"
   },
   {
     "officer_id": "959308",
@@ -2143286,6 +2146449,172 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Interference with recording",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat to notify ACS",
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Force",
+    "allegation": "Other blunt instrument as a club",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Offensive Language",
+    "allegation": "Disability",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "951385",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Untruthful Statement",
+    "allegation": "Misleading official statement",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "955941",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Force",
+    "allegation": "Other",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "974632",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Miscellaneous - Subject Terminated"
+  },
+  {
+    "officer_id": "974632",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Miscellaneous - Subject Terminated"
+  },
+  {
+    "officer_id": "974632",
+    "complaint_id": "202509209",
+    "complaint_date": "2025-08-17",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Miscellaneous - Subject Terminated"
   },
   {
     "officer_id": "966872",
@@ -2143582,6 +2146911,198 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Seizure of property",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "957914",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "957914",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Interference with recording",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "957914",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "957914",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "957914",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "957914",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "957914",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "957914",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "961624",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "962695",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "962695",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "962695",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide name",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "962695",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide shield number",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "962695",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "968216",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "968216",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "968216",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "968870",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "968870",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "968870",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "968870",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "968870",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "968870",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "968870",
+    "complaint_id": "202509331",
+    "complaint_date": "2025-06-16",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Unable to Determine"
   },
   {
     "officer_id": "980921",
@@ -2146243,6 +2149764,54 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of arrest",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "968777",
+    "complaint_id": "202509963",
+    "complaint_date": "2025-08-19",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "968777",
+    "complaint_id": "202509963",
+    "complaint_date": "2025-08-19",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Substantiated (Formalized Training)"
+  },
+  {
+    "officer_id": "979094",
+    "complaint_id": "202509963",
+    "complaint_date": "2025-08-19",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Substantiated (Command Discipline A)"
+  },
+  {
+    "officer_id": "979094",
+    "complaint_id": "202509963",
+    "complaint_date": "2025-08-19",
+    "fado_type": "Discourtesy",
+    "allegation": "Gesture",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "979094",
+    "complaint_id": "202509963",
+    "complaint_date": "2025-08-19",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unable to Determine"
+  },
+  {
+    "officer_id": "979094",
+    "complaint_id": "202509963",
+    "complaint_date": "2025-08-19",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Unable to Determine"
   },
   {
     "officer_id": "966226",
@@ -2150813,6 +2154382,22 @@
     "board_disposition": "Within NYPD Guidelines"
   },
   {
+    "officer_id": "962160",
+    "complaint_id": "202511299",
+    "complaint_date": "2025-06-06",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "963438",
+    "complaint_id": "202511299",
+    "complaint_date": "2025-06-06",
+    "fado_type": "Force",
+    "allegation": "Gun pointed",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "945798",
     "complaint_id": "202511309",
     "complaint_date": "2025-10-24",
@@ -2154056,6 +2157641,52 @@
     "board_disposition": "Unable to Determine"
   },
   {
+    "officer_id": "973406",
+    "complaint_id": "202512218",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Frisk",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "973406",
+    "complaint_id": "202512218",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Search (of person)",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "973406",
+    "complaint_id": "202512218",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "973406",
+    "complaint_id": "202512218",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "973406",
+    "complaint_id": "202512218",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Unfounded"
+  },
+  {
     "officer_id": "954346",
     "complaint_id": "202512227",
     "complaint_date": "2025-10-16",
@@ -2154980,6 +2158611,70 @@
     "fado_type": "Discourtesy",
     "allegation": "Word",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "942065",
+    "complaint_id": "202512504",
+    "complaint_date": "2025-11-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to Explain",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "942065",
+    "complaint_id": "202512504",
+    "complaint_date": "2025-11-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Obstructed Shield Number",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "942065",
+    "complaint_id": "202512504",
+    "complaint_date": "2025-11-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "942065",
+    "complaint_id": "202512504",
+    "complaint_date": "2025-11-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "942065",
+    "complaint_id": "202512504",
+    "complaint_date": "2025-11-30",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "942065",
+    "complaint_id": "202512504",
+    "complaint_date": "2025-11-30",
+    "fado_type": "Force",
+    "allegation": "Handcuffs too tight",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "942065",
+    "complaint_id": "202512504",
+    "complaint_date": "2025-11-30",
+    "fado_type": "Force",
+    "allegation": "Other",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "942065",
+    "complaint_id": "202512504",
+    "complaint_date": "2025-11-30",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Miscellaneous - Subject Retired"
   },
   {
     "officer_id": "976774",
@@ -2159999,6 +2163694,62 @@
     "board_disposition": "Complainant Unavailable"
   },
   {
+    "officer_id": "946628",
+    "complaint_id": "202601265",
+    "complaint_date": "2025-06-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "956809",
+    "complaint_id": "202601265",
+    "complaint_date": "2025-06-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "956809",
+    "complaint_id": "202601265",
+    "complaint_date": "2025-06-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "958556",
+    "complaint_id": "202601265",
+    "complaint_date": "2025-06-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Miscellaneous - Subject Retired"
+  },
+  {
+    "officer_id": "962838",
+    "complaint_id": "202601265",
+    "complaint_date": "2025-06-12",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Miscellaneous - Subject Resigned"
+  },
+  {
+    "officer_id": "962838",
+    "complaint_id": "202601265",
+    "complaint_date": "2025-06-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Miscellaneous - Subject Resigned"
+  },
+  {
+    "officer_id": "962838",
+    "complaint_id": "202601265",
+    "complaint_date": "2025-06-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Miscellaneous - Subject Resigned"
+  },
+  {
     "officer_id": "973270",
     "complaint_id": "202601267",
     "complaint_date": "2026-01-21",
@@ -2161629,6 +2165380,34 @@
     "fado_type": "Force",
     "allegation": "Restricted Breathing",
     "board_disposition": "Alleged Victim Unavailable"
+  },
+  {
+    "officer_id": "948282",
+    "complaint_id": "202601680",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Force",
+    "allegation": "Vehicle",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "948282",
+    "complaint_id": "202601680",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Force",
+    "allegation": "Vehicle",
+    "board_disposition": "Substantiated (Charges)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
+  },
+  {
+    "officer_id": "970592",
+    "complaint_id": "202601680",
+    "complaint_date": "2025-08-18",
+    "fado_type": "Force",
+    "allegation": "Gun pointed",
+    "board_disposition": "Within NYPD Guidelines"
   },
   {
     "officer_id": "972906",
@@ -2176286,6 +2180065,14 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "961247",
+    "complaint_id": "202606559",
+    "complaint_date": "2025-07-25",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Unlawful Arrest",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
     "officer_id": "948639",
     "complaint_id": "202606560",
     "complaint_date": "2026-07-01",
@@ -2177034,6 +2180821,62 @@
     "fado_type": "Discourtesy",
     "allegation": "Word",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "955509",
+    "complaint_id": "202606770",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "955509",
+    "complaint_id": "202606770",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "969604",
+    "complaint_id": "202606770",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Forcible Removal to Hospital",
+    "board_disposition": "Within NYPD Guidelines"
+  },
+  {
+    "officer_id": "969604",
+    "complaint_id": "202606770",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "969604",
+    "complaint_id": "202606770",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "969604",
+    "complaint_id": "202606770",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Unfounded"
+  },
+  {
+    "officer_id": "969604",
+    "complaint_id": "202606770",
+    "complaint_date": "2025-07-23",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Unfounded"
   },
   {
     "officer_id": "961331",
@@ -2182486,6 +2186329,14 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "967860",
+    "complaint_id": "202609122",
+    "complaint_date": "2025-12-10",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
     "officer_id": "929195",
     "complaint_id": "202609131",
     "complaint_date": "2026-08-09",
@@ -2185763,6 +2189614,22 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "968098",
+    "complaint_id": "202610226",
+    "complaint_date": "2026-09-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "971620",
+    "complaint_id": "202610226",
+    "complaint_date": "2026-09-21",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
     "officer_id": "974759",
     "complaint_id": "202610257",
     "complaint_date": "2026-09-22",
@@ -2185899,6 +2189766,38 @@
     "board_disposition": "Closed - Pending Litigation"
   },
   {
+    "officer_id": "961761",
+    "complaint_id": "202610372",
+    "complaint_date": "2026-09-09",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "961761",
+    "complaint_id": "202610372",
+    "complaint_date": "2026-09-09",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "969435",
+    "complaint_id": "202610372",
+    "complaint_date": "2026-09-09",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "969435",
+    "complaint_id": "202610372",
+    "complaint_date": "2026-09-09",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
     "officer_id": "939158",
     "complaint_id": "202610377",
     "complaint_date": "2026-09-11",
@@ -2185920,6 +2189819,22 @@
     "complaint_date": "2026-09-21",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to obtain medical treatment",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "976898",
+    "complaint_id": "202610380",
+    "complaint_date": "2026-09-01",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "978486",
+    "complaint_id": "202610380",
+    "complaint_date": "2026-09-01",
+    "fado_type": "Force",
+    "allegation": "Physical force",
     "board_disposition": "Closed - Pending Litigation"
   },
   {
@@ -2186243,6 +2190158,14 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "950733",
+    "complaint_id": "202610617",
+    "complaint_date": "2026-09-28",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
     "officer_id": "959852",
     "complaint_id": "202610625",
     "complaint_date": "2026-10-07",
@@ -2186257,6 +2190180,38 @@
     "fado_type": "Discourtesy",
     "allegation": "Action",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "966844",
+    "complaint_id": "202610627",
+    "complaint_date": "2026-09-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Obstructed Shield Number",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "975050",
+    "complaint_id": "202610627",
+    "complaint_date": "2026-09-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Entry of Premises",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "975050",
+    "complaint_id": "202610627",
+    "complaint_date": "2026-09-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat to damage/seize property",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "977454",
+    "complaint_id": "202610627",
+    "complaint_date": "2026-09-27",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Obstructed Shield Number",
+    "board_disposition": "Complaint Withdrawn"
   },
   {
     "officer_id": "976662",
@@ -2186305,6 +2190260,30 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of arrest",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "954556",
+    "complaint_id": "202610679",
+    "complaint_date": "2026-10-08",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "954556",
+    "complaint_id": "202610679",
+    "complaint_date": "2026-10-08",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "982385",
+    "complaint_id": "202610679",
+    "complaint_date": "2026-10-08",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Complainant Uncooperative"
   },
   {
     "officer_id": "968667",
@@ -2186393,6 +2190372,14 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "976483",
+    "complaint_id": "202610742",
+    "complaint_date": "2026-10-12",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
     "officer_id": "971589",
     "complaint_id": "202610770",
     "complaint_date": "2026-07-25",
@@ -2186423,6 +2190410,30 @@
     "fado_type": "Discourtesy",
     "allegation": "Word",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "921682",
+    "complaint_id": "202610773",
+    "complaint_date": "2026-10-11",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "921682",
+    "complaint_id": "202610773",
+    "complaint_date": "2026-10-11",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "921682",
+    "complaint_id": "202610773",
+    "complaint_date": "2026-10-11",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
   },
   {
     "officer_id": "968486",
@@ -2186550,6 +2190561,62 @@
     "board_disposition": "Closed - Pending Litigation"
   },
   {
+    "officer_id": "984280",
+    "complaint_id": "202610809",
+    "complaint_date": "2026-10-09",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Failure to provide RTKA card",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "984280",
+    "complaint_id": "202610809",
+    "complaint_date": "2026-10-09",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Alleged Victim Unavailable"
+  },
+  {
+    "officer_id": "984280",
+    "complaint_id": "202610809",
+    "complaint_date": "2026-10-09",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "984315",
+    "complaint_id": "202610809",
+    "complaint_date": "2026-10-09",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Alleged Victim Unavailable"
+  },
+  {
+    "officer_id": "984315",
+    "complaint_id": "202610809",
+    "complaint_date": "2026-10-09",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "984359",
+    "complaint_id": "202610809",
+    "complaint_date": "2026-10-09",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Alleged Victim Unavailable"
+  },
+  {
+    "officer_id": "984359",
+    "complaint_id": "202610809",
+    "complaint_date": "2026-10-09",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
     "officer_id": "942830",
     "complaint_id": "202610814",
     "complaint_date": "2026-09-20",
@@ -2186596,6 +2190663,38 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of arrest",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "941905",
+    "complaint_id": "202610825",
+    "complaint_date": "2026-09-17",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "941905",
+    "complaint_id": "202610825",
+    "complaint_date": "2026-09-17",
+    "fado_type": "Force",
+    "allegation": "Hit against inanimate object",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "941905",
+    "complaint_id": "202610825",
+    "complaint_date": "2026-09-17",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "941905",
+    "complaint_id": "202610825",
+    "complaint_date": "2026-09-17",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Complainant Uncooperative"
   },
   {
     "officer_id": "951964",
@@ -2186702,6 +2190801,46 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "968354",
+    "complaint_id": "202610848",
+    "complaint_date": "2026-09-23",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "968354",
+    "complaint_id": "202610848",
+    "complaint_date": "2026-09-23",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "968434",
+    "complaint_id": "202610848",
+    "complaint_date": "2026-09-23",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "968434",
+    "complaint_id": "202610848",
+    "complaint_date": "2026-09-23",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "964218",
+    "complaint_id": "202610850",
+    "complaint_date": "2026-09-26",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
     "officer_id": "963468",
     "complaint_id": "202610852",
     "complaint_date": "2026-09-29",
@@ -2186740,6 +2190879,22 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of arrest",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "978131",
+    "complaint_id": "202610872",
+    "complaint_date": "2026-10-01",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Search (of person)",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "978131",
+    "complaint_id": "202610872",
+    "complaint_date": "2026-10-01",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Complainant Uncooperative"
   },
   {
     "officer_id": "977768",
@@ -2186811,6 +2190966,30 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of arrest",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "976932",
+    "complaint_id": "202610949",
+    "complaint_date": "2026-10-14",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "976637",
+    "complaint_id": "202610952",
+    "complaint_date": "2026-09-30",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "978986",
+    "complaint_id": "202610952",
+    "complaint_date": "2026-09-30",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
   },
   {
     "officer_id": "947974",
@@ -2186909,6 +2191088,30 @@
     "board_disposition": "Complaint Withdrawn"
   },
   {
+    "officer_id": "966998",
+    "complaint_id": "202611025",
+    "complaint_date": "2026-10-07",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "981796",
+    "complaint_id": "202611025",
+    "complaint_date": "2026-10-07",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "983860",
+    "complaint_id": "202611025",
+    "complaint_date": "2026-10-07",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
     "officer_id": "975507",
     "complaint_id": "202611032",
     "complaint_date": "2026-09-29",
@@ -2186939,6 +2191142,14 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of arrest",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "976859",
+    "complaint_id": "202611046",
+    "complaint_date": "2026-10-02",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Complainant Unavailable"
   },
   {
     "officer_id": "980040",
@@ -2187013,6 +2191224,30 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "951548",
+    "complaint_id": "202611062",
+    "complaint_date": "2026-10-02",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "970647",
+    "complaint_id": "202611062",
+    "complaint_date": "2026-10-02",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "971619",
+    "complaint_id": "202611062",
+    "complaint_date": "2026-10-02",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
     "officer_id": "973826",
     "complaint_id": "202611075",
     "complaint_date": "2026-10-13",
@@ -2187059,6 +2191294,14 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to provide RTKA card",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "974648",
+    "complaint_id": "202611137",
+    "complaint_date": "2026-10-09",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
   },
   {
     "officer_id": "977033",
@@ -2187149,12 +2191392,68 @@
     "board_disposition": "Closed - Pending Litigation"
   },
   {
+    "officer_id": "976822",
+    "complaint_id": "202611188",
+    "complaint_date": "2026-10-12",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
     "officer_id": "978136",
     "complaint_id": "202611205",
     "complaint_date": "2026-10-23",
     "fado_type": "Discourtesy",
     "allegation": "Action",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "976182",
+    "complaint_id": "202611206",
+    "complaint_date": "2026-10-11",
+    "fado_type": "Force",
+    "allegation": "Hit against inanimate object",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "976182",
+    "complaint_id": "202611206",
+    "complaint_date": "2026-10-11",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "980153",
+    "complaint_id": "202611206",
+    "complaint_date": "2026-10-11",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "980153",
+    "complaint_id": "202611206",
+    "complaint_date": "2026-10-11",
+    "fado_type": "Force",
+    "allegation": "Hit against inanimate object",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "980153",
+    "complaint_id": "202611206",
+    "complaint_date": "2026-10-11",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "980153",
+    "complaint_id": "202611206",
+    "complaint_date": "2026-10-11",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Complainant Unavailable"
   },
   {
     "officer_id": "973683",
@@ -2187203,6 +2191502,46 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "970891",
+    "complaint_id": "202611255",
+    "complaint_date": "2026-10-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "970891",
+    "complaint_id": "202611255",
+    "complaint_date": "2026-10-14",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "970891",
+    "complaint_id": "202611255",
+    "complaint_date": "2026-10-14",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "970891",
+    "complaint_id": "202611255",
+    "complaint_date": "2026-10-14",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "970891",
+    "complaint_id": "202611255",
+    "complaint_date": "2026-10-14",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
     "officer_id": "973266",
     "complaint_id": "202611267",
     "complaint_date": "2026-10-24",
@@ -2187211,12 +2191550,108 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "963301",
+    "complaint_id": "202611268",
+    "complaint_date": "2026-10-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "963301",
+    "complaint_id": "202611268",
+    "complaint_date": "2026-10-13",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Refusal to provide name",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "963301",
+    "complaint_id": "202611268",
+    "complaint_date": "2026-10-13",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "963301",
+    "complaint_id": "202611268",
+    "complaint_date": "2026-10-13",
+    "fado_type": "Offensive Language",
+    "allegation": "Other",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "975962",
+    "complaint_id": "202611273",
+    "complaint_date": "2026-10-14",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "975962",
+    "complaint_id": "202611273",
+    "complaint_date": "2026-10-14",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
     "officer_id": "983660",
     "complaint_id": "202611280",
     "complaint_date": "2026-09-10",
     "fado_type": "Discourtesy",
     "allegation": "Word",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "966002",
+    "complaint_id": "202611306",
+    "complaint_date": "2026-10-16",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "966002",
+    "complaint_id": "202611306",
+    "complaint_date": "2026-10-16",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "972782",
+    "complaint_id": "202611312",
+    "complaint_date": "2026-10-16",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Other",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "972782",
+    "complaint_id": "202611312",
+    "complaint_date": "2026-10-16",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "972782",
+    "complaint_id": "202611312",
+    "complaint_date": "2026-10-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "972782",
+    "complaint_id": "202611312",
+    "complaint_date": "2026-10-16",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Closed - Pending Litigation"
   },
   {
     "officer_id": "981055",
@@ -2187251,6 +2191686,86 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "963510",
+    "complaint_id": "202611336",
+    "complaint_date": "2026-10-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "964703",
+    "complaint_id": "202611336",
+    "complaint_date": "2026-10-10",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Vehicle stop",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "954648",
+    "complaint_id": "202611350",
+    "complaint_date": "2026-10-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "954648",
+    "complaint_id": "202611350",
+    "complaint_date": "2026-10-20",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "954648",
+    "complaint_id": "202611350",
+    "complaint_date": "2026-10-20",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "968718",
+    "complaint_id": "202611350",
+    "complaint_date": "2026-10-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "968718",
+    "complaint_id": "202611350",
+    "complaint_date": "2026-10-20",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "968718",
+    "complaint_id": "202611350",
+    "complaint_date": "2026-10-20",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "976600",
+    "complaint_id": "202611350",
+    "complaint_date": "2026-10-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "977757",
+    "complaint_id": "202611350",
+    "complaint_date": "2026-10-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
     "officer_id": "957009",
     "complaint_id": "202611370",
     "fado_type": "Discourtesy",
@@ -2187258,11 +2191773,184 @@
     "board_disposition": "SRAD Closure"
   },
   {
+    "officer_id": "948300",
+    "complaint_id": "202611422",
+    "complaint_date": "2026-06-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "948300",
+    "complaint_id": "202611422",
+    "complaint_date": "2026-06-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "971643",
+    "complaint_id": "202611422",
+    "complaint_date": "2026-06-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "973672",
+    "complaint_id": "202611441",
+    "complaint_date": "2026-10-16",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "982289",
+    "complaint_id": "202611441",
+    "complaint_date": "2026-10-16",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "982289",
+    "complaint_id": "202611441",
+    "complaint_date": "2026-10-16",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "950580",
+    "complaint_id": "202611473",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Entry of Premises",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "950580",
+    "complaint_id": "202611473",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Improper use of body-worn camera",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "950580",
+    "complaint_id": "202611473",
+    "fado_type": "Force",
+    "allegation": "Gun pointed",
+    "board_disposition": "Complainant Unavailable"
+  },
+  {
+    "officer_id": "954452",
+    "complaint_id": "202611539",
+    "complaint_date": "2026-10-20",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "954452",
+    "complaint_id": "202611539",
+    "complaint_date": "2026-10-20",
+    "fado_type": "Force",
+    "allegation": "Other",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "966795",
+    "complaint_id": "202611539",
+    "complaint_date": "2026-10-20",
+    "fado_type": "Force",
+    "allegation": "Other",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "977292",
+    "complaint_id": "202611565",
+    "complaint_date": "2026-10-04",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Interference with recording",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "977292",
+    "complaint_id": "202611565",
+    "complaint_date": "2026-10-04",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Property damaged",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "977292",
+    "complaint_id": "202611565",
+    "complaint_date": "2026-10-04",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "977292",
+    "complaint_id": "202611565",
+    "complaint_date": "2026-10-04",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
     "officer_id": "961043",
     "complaint_id": "202611590",
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of arrest",
     "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "966289",
+    "complaint_id": "202611594",
+    "complaint_date": "2025-11-23",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of force (verbal or physical)",
+    "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "962164",
+    "complaint_id": "202611659",
+    "complaint_date": "2026-11-01",
+    "fado_type": "Force",
+    "allegation": "Hit against inanimate object",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "962304",
+    "complaint_id": "202611659",
+    "complaint_date": "2026-11-01",
+    "fado_type": "Force",
+    "allegation": "Hit against inanimate object",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "963958",
+    "complaint_id": "202611659",
+    "complaint_date": "2026-11-01",
+    "fado_type": "Force",
+    "allegation": "Hit against inanimate object",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "963958",
+    "complaint_id": "202611659",
+    "complaint_date": "2026-11-01",
+    "fado_type": "Force",
+    "allegation": "Nonlethal restraining device",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "978754",
+    "complaint_id": "202611667",
+    "complaint_date": "2026-10-31",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Closed - Pending Litigation"
   },
   {
     "officer_id": "971159",
@@ -2187276,6 +2191964,76 @@
     "complaint_id": "202611725",
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of summons",
+    "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "951748",
+    "complaint_id": "202611801",
+    "complaint_date": "2026-10-31",
+    "fado_type": "Force",
+    "allegation": "Chokehold",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "951748",
+    "complaint_id": "202611801",
+    "complaint_date": "2026-10-31",
+    "fado_type": "Force",
+    "allegation": "Restricted Breathing",
+    "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "953535",
+    "complaint_id": "202611818",
+    "complaint_date": "2026-11-03",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "981643",
+    "complaint_id": "202611818",
+    "complaint_date": "2026-11-03",
+    "fado_type": "Force",
+    "allegation": "Gun pointed",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "981643",
+    "complaint_id": "202611818",
+    "complaint_date": "2026-11-03",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "981643",
+    "complaint_id": "202611818",
+    "complaint_date": "2026-11-03",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "981643",
+    "complaint_id": "202611818",
+    "complaint_date": "2026-11-03",
+    "fado_type": "Force",
+    "allegation": "Physical force",
+    "board_disposition": "Complainant Uncooperative"
+  },
+  {
+    "officer_id": "961220",
+    "complaint_id": "202612041",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Threat of arrest",
+    "board_disposition": "SRAD Closure"
+  },
+  {
+    "officer_id": "938783",
+    "complaint_id": "202612091",
+    "fado_type": "Discourtesy",
+    "allegation": "Word",
     "board_disposition": "SRAD Closure"
   }
 ]
