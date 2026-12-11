@@ -1,5 +1,5 @@
 {
-  "lastPublishDate": "10/19/2026",
+  "lastPublishDate": "12/11/2026",
   "departureLetters": [
     {
       "CaseNumber": "201804621",
@@ -2843,7 +2843,7 @@
       "FirstName": "Patrick",
       "LastName": "Auguste",
       "FileLink": "https://www1.nyc.gov/assets/ccrb/downloads/pdf/complaints/complaint-outcomes/redacted-departure-letters/202502760_Tax976931_RedactedDepartureLetter.pdf",
-      "RedactedClosingReportFileName": ""
+      "RedactedClosingReportFileName": "202502760_RedactedClosingReport.pdf"
     },
     {
       "CaseNumber": "202503227",
@@ -2873,13 +2873,22 @@
       "RedactedClosingReportFileName": ""
     },
     {
+      "CaseNumber": "202503790",
+      "ReportYear": "2026",
+      "ReportMonth": "10",
+      "FirstName": "Timothy",
+      "LastName": "Marx",
+      "FileLink": "https://www1.nyc.gov/assets/ccrb/downloads/pdf/complaints/complaint-outcomes/redacted-departure-letters/202503790_Tax937037_RedactedDepartureLetter.pdf",
+      "RedactedClosingReportFileName": ""
+    },
+    {
       "CaseNumber": "202503872",
       "ReportYear": "2026",
       "ReportMonth": "10",
       "FirstName": "Jefry",
       "LastName": "Aguilera",
       "FileLink": "https://www1.nyc.gov/assets/ccrb/downloads/pdf/complaints/complaint-outcomes/redacted-departure-letters/202503872_Tax975265_RedactedDepartureLetter.pdf",
-      "RedactedClosingReportFileName": ""
+      "RedactedClosingReportFileName": "202503872_RedactedClosingReport.pdf"
     },
     {
       "CaseNumber": "202503929",
@@ -2897,6 +2906,15 @@
       "FirstName": "Jamil",
       "LastName": "Haddad",
       "FileLink": "https://www1.nyc.gov/assets/ccrb/downloads/pdf/complaints/complaint-outcomes/redacted-departure-letters/202503929_Tax969767_RedactedDepartureLetter.pdf",
+      "RedactedClosingReportFileName": ""
+    },
+    {
+      "CaseNumber": "202504003",
+      "ReportYear": "2026",
+      "ReportMonth": "10",
+      "FirstName": "Lawrence",
+      "LastName": "Granshaw",
+      "FileLink": "https://www1.nyc.gov/assets/ccrb/downloads/pdf/complaints/complaint-outcomes/redacted-departure-letters/202504003_Tax944609_RedactedDepartureLetter.pdf",
       "RedactedClosingReportFileName": ""
     },
     {
@@ -2924,6 +2942,42 @@
       "FirstName": "Jamal",
       "LastName": "Richardson",
       "FileLink": "https://www1.nyc.gov/assets/ccrb/downloads/pdf/complaints/complaint-outcomes/redacted-departure-letters/202505468_Tax972900_RedactedDepartureLetter.pdf",
+      "RedactedClosingReportFileName": "202505468_RedactedClosingReport.pdf"
+    },
+    {
+      "CaseNumber": "202505741",
+      "ReportYear": "2026",
+      "ReportMonth": "12",
+      "FirstName": "Angel",
+      "LastName": "Caba",
+      "FileLink": "https://www1.nyc.gov/assets/ccrb/downloads/pdf/complaints/complaint-outcomes/redacted-departure-letters/202505741_Tax968981_RedactedDepartureLetter.pdf",
+      "RedactedClosingReportFileName": ""
+    },
+    {
+      "CaseNumber": "202505741",
+      "ReportYear": "2026",
+      "ReportMonth": "12",
+      "FirstName": "Jerry",
+      "LastName": "Celus",
+      "FileLink": "https://www1.nyc.gov/assets/ccrb/downloads/pdf/complaints/complaint-outcomes/redacted-departure-letters/202505741_Tax962305_RedactedDepartureLetter.pdf",
+      "RedactedClosingReportFileName": ""
+    },
+    {
+      "CaseNumber": "202506973",
+      "ReportYear": "2026",
+      "ReportMonth": "12",
+      "FirstName": "Brian",
+      "LastName": "Henn",
+      "FileLink": "https://www1.nyc.gov/assets/ccrb/downloads/pdf/complaints/complaint-outcomes/redacted-departure-letters/202506973_Tax950580_RedactedDepartureLetter.pdf",
+      "RedactedClosingReportFileName": ""
+    },
+    {
+      "CaseNumber": "202508793",
+      "ReportYear": "2026",
+      "ReportMonth": "12",
+      "FirstName": "Marko",
+      "LastName": "Sikiric",
+      "FileLink": "https://www1.nyc.gov/assets/ccrb/downloads/pdf/complaints/complaint-outcomes/redacted-departure-letters/202508793_Tax946251_RedactedDepartureLetter.pdf",
       "RedactedClosingReportFileName": ""
     }
   ]
